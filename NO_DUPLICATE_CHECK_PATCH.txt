@@ -1,0 +1,17 @@
+BLACKWOLF V3.5.4 — Pending Detail Preview
+
+Duplicate checking has been removed from the preview UI.
+
+Removed:
+- alienCode duplicate comparison
+- duplicate row highlighting
+- duplicate badge/status
+- duplicate summary counter
+- duplicate-only filter
+- duplicate list in the detail drawer
+
+Kept:
+- alienCode column and search support
+- ProposalID, Policy, CreateDate, Premium, Status, Aging
+- row selection and detail drawer
+- all original workbook-processing logic

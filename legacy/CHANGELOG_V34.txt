@@ -1,0 +1,22 @@
+BLACKWOLF V3.4 Professional Web — Change Summary
+
+1) UI / Visual Upgrade
+- Refined topbar, sidebar, cards, hero section, action buttons, history list, settings cards.
+- Added more polished shadows, spacing, gradients, and improved dark mode.
+- Added runtime advisory banner for Local File mode.
+
+2) Performance / Freeze Reduction
+- Added Embedded Worker fallback to support local file opening better.
+- Improved progress log throttling to reduce heavy DOM updates.
+- Added small UI yields in fallback preflight processing.
+- Auto-request persistent storage where available.
+
+3) Requested Pages / Features
+- Run History with delete button and 4-day countdown retained.
+- Executive Report Viewer retained and polished.
+- Settings & System Information retained and polished.
+- Live current date/time retained in top bar.
+- Guide / how-to image accessible from the top-right button and Settings.
+
+Recommendation:
+For the smoothest performance with large files, open via START_LOCAL_WEB.bat or deploy to GitHub Pages / local HTTP server instead of opening index.html directly.

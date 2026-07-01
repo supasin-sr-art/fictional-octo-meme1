@@ -1,0 +1,10 @@
+BLACKWOLF V3.5.4 — UI Validation Report
+
+PASS — login form and password visibility toggle present
+PASS — cyan / Blue Ice theme present
+PASS — alienCode column remains visible and searchable
+PASS — duplicate-check function removed from Pending Detail Preview
+PASS — duplicate-only button, duplicate counter, red row highlight, and duplicate badge removed
+PASS — detail drawer remains available
+PASS — PNG capture uses bundled html2canvas
+PASS — engine.js, worker.js, db.js, and config.js unchanged from source package

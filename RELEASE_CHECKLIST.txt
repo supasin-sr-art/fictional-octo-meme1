@@ -1,0 +1,22 @@
+BLACKWOLF V3.5.4 RELEASE CHECKLIST
+
+[PASS] Version aligned to 3.5.4 in UI, config, worker, database namespace and documentation
+[PASS] Business logic remains centralized in engine.js
+[PASS] Master Q/R/S/U values are read and preserved at row level
+[PASS] Migration gate blocks Master V3.5.1/V3.5.2 before Run
+[PASS] Carry Forward Waiting Issue is not converted to Menu E
+[PASS] Existing Menu E remains Menu E until removed as issued
+[PASS] Column S is a stored row-level result and is not a date formula
+[PASS] PV is aggregated and uses Status (All)
+[PASS] PV row 1 contains Status and row 2 contains headers
+[PASS] PV Final is generated from the same aggregated rows
+[PASS] Report uses the same aggregation base as PV Final
+[PASS] Report uses one blank row between sections and skips empty blocks
+[PASS] Check and ETL are current-run snapshots
+[PASS] Output names include run date
+[PASS] PV / PV Final / Report date cells use numeric Excel serial values
+[PASS] Report and PV date format is dd/mm/yyyy
+[PASS] CreateDate retains dd/mm/yyyy hh:mm:ss
+[PASS] Date round-trip regression test passes
+[PASS] Engine, Worker, Golden, Date Format and Release tests pass
+[PASS] Manual PDF and SOP updated to V3.5.4

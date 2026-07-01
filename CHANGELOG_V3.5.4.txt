@@ -1,0 +1,15 @@
+BLACKWOLF V3.5.4
+Excel Date Display Compatibility Fix
+
+1. PV, PV Final and Report dates are written as numeric Excel serial dates, not ISO date strings.
+2. Report, PV and PV Final display dates as dd/mm/yyyy.
+3. Data CreateDate remains dd/mm/yyyy hh:mm:ss.
+4. Data Date column T displays dd/mm/yyyy.
+5. Added a round-trip regression test for Excel cell type and number format.
+6. Policy counts, premiums, status logic and aggregation remain unchanged from V3.5.3.
+
+2026-07-01 — CYAN / BLUE ICE UI REFRESH PATCH
+- Added client-side login access gate and password visibility toggle.
+- Added duplicate highlighting and detail inspection for Pending Detail Preview.
+- Replaced tainted foreignObject canvas export with local html2canvas PNG capture.
+- Business logic engine, worker, database, workbook formulas, and workflow behavior unchanged.

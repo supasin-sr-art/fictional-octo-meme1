@@ -1,0 +1,14 @@
+BLACKWOLF V3.5.4 — MTI NAVY COLOR THEME
+
+ขอบเขตการแก้ไข
+- เปลี่ยนเฉพาะชุดสีของ UI ให้ใกล้เคียงภาพตัวอย่าง MTI Labour Portal
+- ใช้โทน Navy, Steel Blue, Ice Blue, White
+- ไม่เปลี่ยน Layout, HTML structure หรือ JavaScript Logic
+- ไม่แก้ engine.js, worker.js, db.js, config.js, app.js หรือ auth.js
+- ไม่แก้การประมวลผล Excel, รายงาน, Login, Storage และ Workflow เดิม
+
+ไฟล์ที่เพิ่ม
+- css/mti-navy-theme.css
+
+ไฟล์ที่แก้
+- styles.css (เพิ่ม import ชุดสีใหม่เป็นลำดับสุดท้าย)

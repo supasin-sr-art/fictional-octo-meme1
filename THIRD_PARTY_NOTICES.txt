@@ -1,0 +1,8 @@
+BLACKWOLF V3.5.4 uses xlsx-js-style for reading and writing Excel workbooks in the browser.
+The upstream license is included in vendor/XLSX_JS_STYLE_LICENSE.
+
+BLACKWOLF processes uploaded workbooks locally in the browser. The bundled library is not modified at runtime.
+
+BLACKWOLF V3.5.4 Cyan UI Refresh bundles html2canvas 1.4.1 for local PNG report capture.
+The upstream license is included in vendor/HTML2CANVAS_LICENSE.
+html2canvas is used only in the browser and does not change BLACKWOLF business logic or workbook generation.

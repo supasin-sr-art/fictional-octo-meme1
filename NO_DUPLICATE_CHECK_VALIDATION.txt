@@ -1,0 +1,23 @@
+BLACKWOLF V3.5.4 — NO DUPLICATE CHECK VALIDATION
+
+Scope: Pending Detail Preview UI only
+PASS — duplicate comparison removed
+PASS — duplicate-only filter removed
+PASS — duplicate counter removed
+PASS — red duplicate row highlighting removed
+PASS — duplicate badge and duplicate drawer list removed
+PASS — alienCode remains visible and searchable
+PASS — row detail drawer remains available
+PASS — JavaScript syntax check
+PASS — ui-refresh.test.cjs
+PASS — engine.test.cjs
+PASS — worker.test.cjs
+PASS — release.test.cjs
+PASS — date-format.test.cjs
+PASS — golden-report.test.cjs
+
+Core workflow files unchanged:
+engine.js  242985f451a293ee8216e6bee3f1ffc183c0aad163e5d43ab03eb2f81021eaa3
+worker.js  96052054d59c3aca2a20bc9fcfef2c2c44b1ef158a7fad5ccf4e7453379ee44d
+db.js  30fc7cc23d7fd932f98395175881d1ac8fc04ae74b8211645ae87e6e3600773f
+config.js  db90054bfb31ded5880fb93fb0b437756110a16168f1a3644f06342680a27f08

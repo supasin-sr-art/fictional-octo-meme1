@@ -1,0 +1,51 @@
+BLACKWOLF V3.5.4 VALIDATION REPORT
+
+Scope
+- Row-level status preservation from Master columns Q/R/S/U
+- PV / PV Final / Report aggregation and reconciliation
+- Duplicate detail handling
+- Version and release integrity
+
+Golden comparison from uploaded workbooks
+- Manual Data: 199 detail rows, 96 unique policy groups, TotalPremium 202,610.00
+- Manual PV Final: 96 policy rows
+- Previous Web PV final: 199 raw detail rows
+- Root cause 1: the web logic converted every Master Carry Forward row to Menu E and overwrote the existing per-row Master status
+- Root cause 2: PV final copied raw detail rows instead of using the pivot-level aggregation
+- Root cause 3: the PV layout contained unnecessary spacer rows and did not match the manual workbook
+
+V3.5.4 date compatibility validation
+- Data!L2: numeric Excel date, format dd/mm/yyyy hh:mm:ss
+- Data!T2: numeric Excel date, format dd/mm/yyyy
+- PV!A3: numeric Excel date, format dd/mm/yyyy
+- PV Final!A2: numeric Excel date, format dd/mm/yyyy
+- Report date rows: numeric Excel dates, format dd/mm/yyyy
+- XLSX write/read round-trip preserves numeric date cells and formats
+- No ISO `T00:00:00.000Z` values are written into report date cells
+
+Expected corrected report
+- Total: 96 policies, 202,610.00
+- Waiting Issue: 88 policies, 162,020.00
+  - 29/06/2026: 65 policies, 131,520.00
+  - 30/06/2026: 23 policies, 30,500.00
+- Menu E: 8 policies, 40,590.00
+  - 26/06/2026: 5 policies, 35,640.00
+  - 27/06/2026: 3 policies, 4,950.00
+
+Automated validation
+PASS JavaScript syntax
+PASS Engine regression tests
+PASS Worker regression tests
+PASS Release integrity tests
+PASS Golden Data status: 41 Menu E details and 158 Waiting Issue details
+PASS Golden PV Final: 96 policy rows and TotalPremium 202,610.00
+PASS Golden Waiting Issue: 88 policies and 162,020.00
+PASS Golden Menu E: 8 policies and 40,590.00
+PASS Existing Master Waiting Issue remains Waiting Issue
+PASS Existing Master Menu E remains Menu E
+PASS New Daily rows remain Waiting Issue unless a higher-priority rule applies
+PASS Duplicate details aggregate to one policy group and sum TotalPremium
+PASS PV, PV Final and Report use one shared aggregation function
+PASS PV Status is row 1 and headers are row 2
+PASS Known-bad Master V3.5.1/V3.5.2 is blocked before Run
+PASS active version is 3.5.4

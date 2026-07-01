@@ -1,0 +1,9 @@
+BLACKWOLF V3.5.4 — Cyan UI / Login / Detail Preview
+
+- Cyan + Blue Ice professional UI
+- Login gate with password visibility toggle
+- Pending Detail Preview includes alienCode as a display/search field
+- Duplicate detection has been removed from Pending Detail Preview
+- No duplicate highlighting, duplicate badge, duplicate counter, or duplicate-only filter
+- Row click still opens the detail drawer
+- Workbook engine and workflow logic are unchanged
